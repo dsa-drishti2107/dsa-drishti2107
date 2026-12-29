@@ -1,5 +1,7 @@
 # Hi, I'm Drishti Chauhan
 
+B.Tech CSE student at Dronacharya College of Engineering, Gurugram.
+
 I build projects in C++ using OOP, STL, file handling, searching and sorting.
 
 ## Featured Project
